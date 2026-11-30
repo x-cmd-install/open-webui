@@ -39,9 +39,9 @@
 - repo: nix_unstable
   srcname: open-webui
   visiblename: open-webui
-  version: 0.13.3
+  version: 0.13.4
   origversion: null
-  status: outdated
+  status: newest
   summary: Comprehensive suite for LLMs with a user-friendly WebUI
   maintainers:
     - sbh69840@gmail.com
