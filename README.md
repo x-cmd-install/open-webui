@@ -37,22 +37,22 @@ Total: **702,660** lines of code across **1432** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 159,842 · **Forks**: 23,198 · **Open issues**: 11,581 · **Contributors**: 881
+- **Stars**: 159,967 · **Forks**: 23,207 · **Open issues**: 11,625 · **Contributors**: 881
 
 ## Totals (cumulative)
 
-- **Releases**: 183 · **Merged PRs**: 5681 · **Open PRs**: 103 · **Closed issues**: 11296 · **Open issues**: 285 · **Commits**: 21286
+- **Releases**: 183 · **Merged PRs**: 5786 · **Open PRs**: 11 · **Closed issues**: 11405 · **Open issues**: 220 · **Commits**: 21286
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 6 | 445 | 101 | 663 | 160 | 915 |
-| last60d | 2026-10-01 | 12 | 1132 | 101 | 1276 | 196 | 2335 |
-| 90d | 2026-09-01 | 13 | 1491 | 101 | 1783 | 231 | 2859 |
-| last180d | 2026-06-03 | 20 | 1999 | 102 | 2695 | 252 | 4714 |
-| 360d | 2025-12-05 | 45 | 2749 | 102 | 4225 | 264 | 7276 |
-| last720d | 2024-12-10 | 100 | 4221 | 103 | 8329 | 277 | 13719 |
+| 30d | 2026-11-01 | 6 | 549 | 9 | 757 | 100 | 915 |
+| last60d | 2026-10-02 | 12 | 1226 | 9 | 1373 | 134 | 2335 |
+| 90d | 2026-09-02 | 13 | 1595 | 9 | 1880 | 165 | 2859 |
+| last180d | 2026-06-04 | 20 | 2104 | 10 | 2791 | 189 | 4714 |
+| 360d | 2025-12-06 | 45 | 2853 | 10 | 4330 | 200 | 7276 |
+| last720d | 2024-12-11 | 100 | 4325 | 11 | 8422 | 212 | 13699 |
 
 ## Distribution status
 
@@ -71,4 +71,4 @@ Install metadata for open-webui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:34:54Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:29:27Z._
