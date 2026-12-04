@@ -2,8 +2,8 @@
   srcname: open-webui
   binname: open-webui
   visiblename: open-webui
-  version: 0.13.4
-  origversion: 0.13.4-4
+  version: 0.13.5
+  origversion: 0.13.5-1
   status: newest
   summary: Web UI and OpenAI API for various LLM runners, including Ollama
   maintainers:
@@ -36,12 +36,32 @@
     - codgician@outlook.com
   licenses:
     - Open WebUI License
+- repo: nix_stable_26_11
+  srcname: open-webui
+  visiblename: open-webui
+  version: 0.13.3
+  origversion: null
+  status: outdated
+  summary: Comprehensive suite for LLMs with a user-friendly WebUI
+  maintainers:
+    - sbh69840@gmail.com
+    - codgician@outlook.com
+  licenses:
+    - Open WebUI License
+- repo: homebrew_casks
+  srcname: open-webui
+  visiblename: Open WebUI
+  version: 0.1.4
+  origversion: null
+  status: outdated
+  summary: Desktop application for Open WebUI
+  vulnerable: true
 - repo: nix_unstable
   srcname: open-webui
   visiblename: open-webui
   version: 0.13.4
   origversion: null
-  status: newest
+  status: outdated
   summary: Comprehensive suite for LLMs with a user-friendly WebUI
   maintainers:
     - sbh69840@gmail.com
@@ -56,7 +76,7 @@
   visiblename: open-webui
   version: 0.13.5
   origversion: 0.13.5-1
-  status: untrusted
+  status: newest
   summary: Web interface for Ollama and OpenAI-compatible APIs
   maintainers:
     - bero@lindev.ch
@@ -64,14 +84,6 @@
     - LicenseRef-Open-WebUI
   categories:
     - Applications/Internet
-- repo: homebrew_casks
-  srcname: open-webui
-  visiblename: Open WebUI
-  version: 0.1.4
-  origversion: null
-  status: outdated
-  summary: Desktop application for Open WebUI
-  vulnerable: true
 - repo: nix_stable_24_05
   srcname: open-webui
   visiblename: open-webui
