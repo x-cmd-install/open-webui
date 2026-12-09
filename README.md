@@ -37,22 +37,22 @@ Total: **738,824** lines of code across **1522** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 160,520 · **Forks**: 23,288 · **Open issues**: 11,833 · **Contributors**: 886
+- **Stars**: 160,598 · **Forks**: 23,299 · **Open issues**: 11,880 · **Contributors**: 886
 
 ## Totals (cumulative)
 
-- **Releases**: 184 · **Merged PRs**: 5978 · **Open PRs**: 7 · **Closed issues**: 11650 · **Open issues**: 183 · **Commits**: 21921
+- **Releases**: 184 · **Merged PRs**: 6002 · **Open PRs**: 9 · **Closed issues**: 11683 · **Open issues**: 197 · **Commits**: 21921
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 6 | 611 | 6 | 844 | 66 | 1219 |
-| last60d | 2026-10-09 | 13 | 1320 | 6 | 1496 | 103 | 2540 |
-| 90d | 2026-09-09 | 14 | 1720 | 6 | 2007 | 133 | 3402 |
-| last180d | 2026-06-11 | 21 | 2230 | 7 | 2989 | 160 | 5342 |
-| 360d | 2025-12-13 | 46 | 3023 | 7 | 4526 | 169 | 7882 |
-| last720d | 2024-12-18 | 100 | 4503 | 7 | 8624 | 176 | 14194 |
+| 30d | 2026-11-09 | 3 | 622 | 8 | 855 | 79 | 1219 |
+| last60d | 2026-10-10 | 13 | 1305 | 8 | 1517 | 117 | 2540 |
+| 90d | 2026-09-10 | 14 | 1738 | 8 | 2026 | 146 | 3402 |
+| last180d | 2026-06-12 | 21 | 2244 | 9 | 3008 | 174 | 5342 |
+| 360d | 2025-12-14 | 46 | 3046 | 9 | 4554 | 183 | 7882 |
+| last720d | 2024-12-19 | 100 | 4524 | 9 | 8646 | 190 | 14182 |
 
 ## Distribution status
 
@@ -71,4 +71,4 @@ Install metadata for open-webui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T10:37:39Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T10:48:58Z._
