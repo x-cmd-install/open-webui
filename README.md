@@ -37,22 +37,22 @@ Total: **738,824** lines of code across **1522** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 161,212 · **Forks**: 23,369 · **Open issues**: 12,043 · **Contributors**: 884
+- **Stars**: 161,295 · **Forks**: 23,381 · **Open issues**: 12,065 · **Contributors**: 884
 
 ## Totals (cumulative)
 
-- **Releases**: 184 · **Merged PRs**: 6131 · **Open PRs**: 25 · **Closed issues**: 11849 · **Open issues**: 194 · **Commits**: 21921
+- **Releases**: 184 · **Merged PRs**: 6158 · **Open PRs**: 13 · **Closed issues**: 11890 · **Open issues**: 175 · **Commits**: 21921
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 3 | 622 | 24 | 737 | 76 | 968 |
-| last60d | 2026-10-17 | 9 | 1208 | 24 | 1495 | 122 | 2232 |
-| 90d | 2026-09-17 | 14 | 1833 | 24 | 2106 | 146 | 3307 |
-| last180d | 2026-06-19 | 21 | 2362 | 25 | 3124 | 176 | 5232 |
-| 360d | 2025-12-21 | 46 | 3153 | 25 | 4684 | 183 | 7790 |
-| last720d | 2024-12-26 | 100 | 4636 | 25 | 8749 | 187 | 14019 |
+| 30d | 2026-11-17 | 3 | 627 | 12 | 746 | 56 | 968 |
+| last60d | 2026-10-18 | 9 | 1222 | 12 | 1521 | 103 | 2232 |
+| 90d | 2026-09-18 | 14 | 1849 | 12 | 2133 | 126 | 3307 |
+| last180d | 2026-06-20 | 21 | 2388 | 13 | 3161 | 157 | 5232 |
+| 360d | 2025-12-22 | 45 | 3178 | 13 | 4707 | 163 | 7790 |
+| last720d | 2024-12-27 | 100 | 4660 | 13 | 8776 | 168 | 13995 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for open-webui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:35:33Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T05:30:23Z._
