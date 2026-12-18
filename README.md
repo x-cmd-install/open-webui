@@ -14,15 +14,15 @@ x install open-webui
 
 ## Code insight
 
-Total: **738,824** lines of code across **1522** files in the top 5 languages.
+Total: **800,683** lines of code across **1648** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 384,657 | 0 | 0 | 74 |
-| Python | 127,929 | 5,000 | 21,641 | 363 |
-| Svelte | 96,701 | 1,211 | 4,399 | 893 |
-| JavaScript | 74,852 | 3,844 | 196 | 17 |
-| TypeScript | 37,956 | 1,000 | 3,842 | 175 |
+| Json | 425,242 | 0 | 0 | 74 |
+| Python | 137,200 | 5,268 | 23,054 | 389 |
+| Svelte | 104,144 | 1,317 | 4,522 | 965 |
+| JavaScript | 75,191 | 3,865 | 224 | 18 |
+| TypeScript | 41,889 | 1,253 | 4,225 | 202 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **738,824** lines of code across **1522** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.14.0` (2026-12-07)
-- **Last commit**: 2026-12-07
+- **Latest**: `v0.14.2` (2026-12-18)
+- **Last commit**: 2026-12-18
 
 ## Popularity
 
-- **Stars**: 161,295 · **Forks**: 23,381 · **Open issues**: 12,065 · **Contributors**: 884
+- **Stars**: 161,388 · **Forks**: 23,390 · **Open issues**: 12,105 · **Contributors**: 889
 
 ## Totals (cumulative)
 
-- **Releases**: 184 · **Merged PRs**: 6158 · **Open PRs**: 13 · **Closed issues**: 11890 · **Open issues**: 175 · **Commits**: 21921
+- **Releases**: 186 · **Merged PRs**: 6246 · **Open PRs**: 8 · **Closed issues**: 11934 · **Open issues**: 171 · **Commits**: 22425
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 3 | 627 | 12 | 746 | 56 | 968 |
-| last60d | 2026-10-18 | 9 | 1222 | 12 | 1521 | 103 | 2232 |
-| 90d | 2026-09-18 | 14 | 1849 | 12 | 2133 | 126 | 3307 |
-| last180d | 2026-06-20 | 21 | 2388 | 13 | 3161 | 157 | 5232 |
-| 360d | 2025-12-22 | 45 | 3178 | 13 | 4707 | 163 | 7790 |
-| last720d | 2024-12-27 | 100 | 4660 | 13 | 8776 | 168 | 13995 |
+| 30d | 2026-11-18 | 4 | 703 | 7 | 772 | 50 | 1477 |
+| last60d | 2026-10-19 | 11 | 1307 | 7 | 1553 | 98 | 2741 |
+| 90d | 2026-09-19 | 16 | 1912 | 7 | 2146 | 122 | 3816 |
+| last180d | 2026-06-21 | 23 | 2476 | 8 | 3203 | 153 | 5741 |
+| 360d | 2025-12-23 | 46 | 3264 | 8 | 4746 | 159 | 8299 |
+| last720d | 2024-12-28 | 100 | 4745 | 8 | 8814 | 164 | 14477 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for open-webui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T05:30:23Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T04:52:31Z._
