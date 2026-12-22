@@ -37,30 +37,22 @@ Total: **800,864** lines of code across **1648** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 161,614 · **Forks**: 23,433 · **Open issues**: 12,156 · **Contributors**: 894
+- **Stars**: 161,695 · **Forks**: 23,458 · **Open issues**: 12,180 · **Contributors**: 894
 
 ## Totals (cumulative)
 
-- **Releases**: 187 · **Merged PRs**: 6290 · **Open PRs**: 13 · **Closed issues**: 11977 · **Open issues**: 179 · **Commits**: 22466
+- **Releases**: 187 · **Merged PRs**: 6305 · **Open PRs**: 28 · **Closed issues**: 11987 · **Open issues**: 193 · **Commits**: 22466
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 5 | 730 | 12 | 770 | 59 | 1143 |
-| last60d | 2026-10-22 | 12 | 1251 | 12 | 1507 | 102 | 2475 |
-| 90d | 2026-09-22 | 16 | 1904 | 12 | 2121 | 127 | 3683 |
-| last180d | 2026-06-24 | 24 | 2515 | 13 | 3230 | 161 | 5511 |
-| 360d | 2025-12-26 | 47 | 3305 | 13 | 4772 | 167 | 8259 |
-| last720d | 2024-12-31 | 100 | 4781 | 13 | 8835 | 172 | 14487 |
-
-## Distribution status
-
-Reported by **11** distros on [repology.org](https://repology.org/project/open-webui). **1** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.13.4` | ⚠️ outdated |
+| 30d | 2026-11-22 | 5 | 729 | 27 | 761 | 73 | 1143 |
+| last60d | 2026-10-23 | 12 | 1226 | 27 | 1495 | 115 | 2475 |
+| 90d | 2026-09-23 | 16 | 1899 | 27 | 2113 | 139 | 3683 |
+| last180d | 2026-06-25 | 24 | 2529 | 28 | 3233 | 175 | 5511 |
+| 360d | 2025-12-27 | 47 | 3311 | 28 | 4774 | 181 | 8259 |
+| last720d | 2025-01-01 | 100 | 4788 | 28 | 8840 | 186 | 14446 |
 
 ## Improve this data
 
@@ -71,4 +63,4 @@ Install metadata for open-webui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T04:58:20Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:16:14Z._
