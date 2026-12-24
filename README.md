@@ -37,22 +37,22 @@ Total: **800,864** lines of code across **1648** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 161,790 · **Forks**: 23,455 · **Open issues**: 12,192 · **Contributors**: 894
+- **Stars**: 161,890 · **Forks**: 23,458 · **Open issues**: 12,205 · **Contributors**: 894
 
 ## Totals (cumulative)
 
-- **Releases**: 187 · **Merged PRs**: 6359 · **Open PRs**: 29 · **Closed issues**: 11992 · **Open issues**: 200 · **Commits**: 22466
+- **Releases**: 187 · **Merged PRs**: 6380 · **Open PRs**: 83 · **Closed issues**: 12006 · **Open issues**: 199 · **Commits**: 22466
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 5 | 759 | 28 | 718 | 80 | 1143 |
-| last60d | 2026-10-24 | 12 | 1263 | 28 | 1482 | 122 | 2475 |
-| 90d | 2026-09-24 | 16 | 1911 | 28 | 2073 | 144 | 3683 |
-| last180d | 2026-06-26 | 24 | 2580 | 29 | 3235 | 182 | 5511 |
-| 360d | 2025-12-28 | 47 | 3363 | 29 | 4775 | 188 | 8259 |
-| last720d | 2025-01-02 | 100 | 4842 | 29 | 8834 | 193 | 14431 |
+| 30d | 2026-11-24 | 5 | 737 | 82 | 697 | 77 | 1143 |
+| last60d | 2026-10-25 | 12 | 1244 | 82 | 1462 | 119 | 2475 |
+| 90d | 2026-09-25 | 16 | 1908 | 82 | 2055 | 141 | 3683 |
+| last180d | 2026-06-27 | 24 | 2600 | 83 | 3245 | 181 | 5511 |
+| 360d | 2025-12-29 | 47 | 3384 | 83 | 4781 | 187 | 8259 |
+| last720d | 2025-01-03 | 100 | 4860 | 83 | 8837 | 192 | 14425 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for open-webui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:38:04Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:41:30Z._
