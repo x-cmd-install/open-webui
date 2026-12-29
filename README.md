@@ -37,22 +37,22 @@ Total: **800,864** lines of code across **1648** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 162,285 · **Forks**: 23,507 · **Open issues**: 12,255 · **Contributors**: 894
+- **Stars**: 162,392 · **Forks**: 23,520 · **Open issues**: 12,274 · **Contributors**: 894
 
 ## Totals (cumulative)
 
-- **Releases**: 187 · **Merged PRs**: 6411 · **Open PRs**: 89 · **Closed issues**: 12033 · **Open issues**: 222 · **Commits**: 22466
+- **Releases**: 187 · **Merged PRs**: 6444 · **Open PRs**: 83 · **Closed issues**: 12046 · **Open issues**: 228 · **Commits**: 22466
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 4 | 719 | 88 | 642 | 96 | 862 |
-| last60d | 2026-10-29 | 11 | 1212 | 88 | 1400 | 140 | 2179 |
-| 90d | 2026-09-29 | 16 | 1884 | 88 | 2012 | 163 | 3582 |
-| last180d | 2026-07-01 | 22 | 2613 | 89 | 3205 | 204 | 5458 |
-| 360d | 2026-01-02 | 47 | 3384 | 89 | 4789 | 210 | 8168 |
-| last720d | 2025-01-07 | 100 | 4884 | 89 | 8835 | 215 | 14382 |
+| 30d | 2026-11-29 | 4 | 685 | 82 | 597 | 100 | 862 |
+| last60d | 2026-10-30 | 10 | 1224 | 82 | 1389 | 145 | 2179 |
+| 90d | 2026-09-30 | 16 | 1902 | 82 | 2012 | 168 | 3582 |
+| last180d | 2026-07-02 | 21 | 2638 | 83 | 3207 | 209 | 5458 |
+| 360d | 2026-01-03 | 47 | 3416 | 83 | 4789 | 216 | 8168 |
+| last720d | 2025-01-08 | 100 | 4914 | 83 | 8840 | 221 | 1 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for open-webui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:44:42Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:45:35Z._
