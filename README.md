@@ -37,22 +37,22 @@ Total: **800,864** lines of code across **1648** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 162,392 · **Forks**: 23,520 · **Open issues**: 12,274 · **Contributors**: 894
+- **Stars**: 162,490 · **Forks**: 23,527 · **Open issues**: 12,286 · **Contributors**: 894
 
 ## Totals (cumulative)
 
-- **Releases**: 187 · **Merged PRs**: 6444 · **Open PRs**: 83 · **Closed issues**: 12046 · **Open issues**: 228 · **Commits**: 22466
+- **Releases**: 187 · **Merged PRs**: 6486 · **Open PRs**: 91 · **Closed issues**: 12060 · **Open issues**: 226 · **Commits**: 22466
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 4 | 685 | 82 | 597 | 100 | 862 |
-| last60d | 2026-10-30 | 10 | 1224 | 82 | 1389 | 145 | 2179 |
-| 90d | 2026-09-30 | 16 | 1902 | 82 | 2012 | 168 | 3582 |
-| last180d | 2026-07-02 | 21 | 2638 | 83 | 3207 | 209 | 5458 |
-| 360d | 2026-01-03 | 47 | 3416 | 83 | 4789 | 216 | 8168 |
-| last720d | 2025-01-08 | 100 | 4914 | 83 | 8840 | 221 | 1 |
+| 30d | 2026-11-30 | 4 | 699 | 90 | 581 | 96 | 862 |
+| last60d | 2026-10-31 | 10 | 1250 | 90 | 1386 | 143 | 2179 |
+| 90d | 2026-10-01 | 16 | 1937 | 90 | 2012 | 166 | 3582 |
+| last180d | 2026-07-03 | 21 | 2677 | 91 | 3212 | 207 | 5458 |
+| 360d | 2026-01-04 | 47 | 3453 | 91 | 4800 | 214 | 8168 |
+| last720d | 2025-01-09 | 100 | 4955 | 91 | 8840 | 218 | 14357 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for open-webui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:45:35Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T05:49:05Z._
