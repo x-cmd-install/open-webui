@@ -37,22 +37,22 @@ Total: **800,864** lines of code across **1648** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 162,490 · **Forks**: 23,527 · **Open issues**: 12,286 · **Contributors**: 894
+- **Stars**: 162,563 · **Forks**: 23,537 · **Open issues**: 12,296 · **Contributors**: 894
 
 ## Totals (cumulative)
 
-- **Releases**: 187 · **Merged PRs**: 6486 · **Open PRs**: 91 · **Closed issues**: 12060 · **Open issues**: 226 · **Commits**: 22466
+- **Releases**: 187 · **Merged PRs**: 6501 · **Open PRs**: 94 · **Closed issues**: 12069 · **Open issues**: 227 · **Commits**: 22466
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 4 | 699 | 90 | 581 | 96 | 862 |
-| last60d | 2026-10-31 | 10 | 1250 | 90 | 1386 | 143 | 2179 |
-| 90d | 2026-10-01 | 16 | 1937 | 90 | 2012 | 166 | 3582 |
-| last180d | 2026-07-03 | 21 | 2677 | 91 | 3212 | 207 | 5458 |
-| 360d | 2026-01-04 | 47 | 3453 | 91 | 4800 | 214 | 8168 |
-| last720d | 2025-01-09 | 100 | 4955 | 91 | 8840 | 218 | 14357 |
+| 30d | 2026-12-01 | 4 | 692 | 93 | 561 | 96 | 862 |
+| last60d | 2026-11-01 | 10 | 1264 | 93 | 1386 | 144 | 2179 |
+| 90d | 2026-10-02 | 16 | 1941 | 93 | 2013 | 167 | 3582 |
+| last180d | 2026-07-04 | 21 | 2691 | 94 | 3215 | 208 | 5458 |
+| 360d | 2026-01-05 | 47 | 3465 | 94 | 4805 | 215 | 8168 |
+| last720d | 2025-01-10 | 100 | 4961 | 94 | 8841 | 219 | 14353 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for open-webui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T05:49:05Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T05:51:01Z._
